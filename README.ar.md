@@ -4,8 +4,10 @@
 
 # RTL for Claude
 
-**أخيرًا، العربية تظهر في Claude كما ينبغي لها.**
-محاذاة من اليمين إلى اليسار تشتغل وحدها، وخط Vazirmatn الأنيق — من دون أي إعداد.
+**اقرأ ردود كلود من اليمين إلى اليسار في المتصفح، وفي محادثة Claude Code داخل VS Code، وفي تطبيق Claude Desktop على macOS.**
+تكتشف الإضافة اتجاه كل فقرة. حتى لو ظهر اسم دالة بالإنجليزية وسط جملة عربية، تظل الجملة مقروءة من اليمين ويبقى سطر الكود من اليسار.
+
+[شاهد الفرق قبل التثبيت وبعده واختر النسخة المناسبة](https://rtl.mahdi.page/ar/)
 
 ![License](https://img.shields.io/badge/License-MIT-3b82f6)
 ![npm](https://img.shields.io/npm/v/rtl-for-claude)
@@ -85,8 +87,7 @@ npx rtl-for-claude
 
 **المتصفّح — Firefox**
 
-1. افتح `about:debugging` ثم اختر **Load Temporary Add-on**.
-2. حدّد الملفّ `browser-extension/manifest.json`.
+[ثبّت RTL for Claude من متجر إضافات Firefox](https://addons.mozilla.org/firefox/addon/rtl-for-claude/).
 
 **VS Code — Claude Code**
 

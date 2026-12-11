@@ -4,8 +4,10 @@
 
 # RTL for Claude
 
-**Right-to-left languages that finally read _right_ in Claude.**
-Automatic RTL + the gorgeous Vazirmatn font. Zero setup.
+**Read Claude right to left in your browser, in Claude Code for VS Code, or in Claude Desktop on macOS.**
+RTL for Claude detects the direction of each paragraph. A Persian, Arabic, Urdu or Hebrew reply can include an English function name while the code block below it stays left to right.
+
+[Try the before-and-after demo and choose your installer](https://rtl.mahdi.page/en/)
 
 ![License](https://img.shields.io/badge/License-MIT-3b82f6)
 ![npm](https://img.shields.io/npm/v/rtl-for-claude)
@@ -48,7 +50,11 @@ Automatic RTL + the gorgeous Vazirmatn font. Zero setup.
 
 ## 🚀 Install
 
-Two ways in — both end up in the same place.
+Choose the Claude RTL installer for the place you chat.
+
+- **Claude on the web** — install the [Firefox add-on](https://addons.mozilla.org/firefox/addon/rtl-for-claude/), or [load the browser extension in Chrome, Edge or Brave](browser-extension#install).
+- **Claude Code in VS Code** — install [RTL for Claude from the Marketplace](https://marketplace.visualstudio.com/items?itemName=mahdigh99.rtl-for-claude) and run `Developer: Reload Window`.
+- **Claude Desktop on macOS** — use the command below and select Claude Desktop to build a separate Claude-RTL app.
 
 ### The quick way — one command
 
@@ -86,8 +92,7 @@ run anything sight unseen, this is your path.
 3. Click **Load unpacked** and select the folder. Done. ✅
 
 **Browser — Firefox**
-1. Open `about:debugging` → **Load Temporary Add-on**.
-2. Select `browser-extension/manifest.json`.
+Install [RTL for Claude from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/rtl-for-claude/).
 
 **VS Code — Claude Code**
 

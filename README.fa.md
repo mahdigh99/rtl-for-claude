@@ -4,8 +4,10 @@
 
 # RTL for Claude
 
-**بالاخره فارسی توی Claude همان‌جوری دیده می‌شود که حقش است.**
-راست‌به‌چپ خودکار، با فونت دل‌نشین وزیرمتن. بدون ذره‌ای تنظیمات.
+**افزونهٔ راست‌چین کلاد برای مرورگر، چت Claude Code در VS Code و اپ Claude Desktop روی مک.**
+وقتی کلاد وسط یه جواب فارسی اسم یه تابع رو میاره، می‌تونی همون جمله رو از راست بخونی و کد زیرش رو از چپ. جهت هر پاراگراف جدا تشخیص داده می‌شه و متن فارسی با فونت وزیرمتن نمایش داده می‌شه.
+
+[نمونهٔ قبل و بعد رو ببین و نسخهٔ مناسب رو نصب کن](https://rtl.mahdi.page/)
 
 ![License](https://img.shields.io/badge/License-MIT-3b82f6)
 ![npm](https://img.shields.io/npm/v/rtl-for-claude)
@@ -86,8 +88,7 @@ npx rtl-for-claude
 
 **مرورگر — Firefox**
 
-1. آدرس `about:debugging` را باز کن و روی **Load Temporary Add-on** بزن.
-2. فایل `browser-extension/manifest.json` را انتخاب کن.
+[افزونهٔ RTL for Claude رو از فروشگاه فایرفاکس نصب کن](https://addons.mozilla.org/firefox/addon/rtl-for-claude/).
 
 **VS Code — Claude Code**
 

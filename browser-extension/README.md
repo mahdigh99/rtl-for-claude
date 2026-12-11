@@ -13,8 +13,7 @@ One codebase, both browsers (Manifest V3).
 2. Click **Load unpacked** and select this `browser-extension` folder.
 
 **Firefox**
-1. Open `about:debugging` → **Load Temporary Add-on**.
-2. Select `manifest.json` in this folder.
+Install [RTL for Claude from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/rtl-for-claude/).
 
 ## Settings
 
@@ -34,6 +33,8 @@ Rebind them at `chrome://extensions/shortcuts` (Chrome) or in the Add-ons
 manager → *Manage Extension Shortcuts* (Firefox).
 
 ## Develop
+
+To test a local checkout in Firefox, open `about:debugging`, select **This Firefox → Load Temporary Add-on**, and choose `manifest.json` in this folder.
 
 ```bash
 node tests/detect.test.js   # unit tests for the detection engine

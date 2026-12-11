@@ -4,8 +4,10 @@
 
 # RTL for Claude
 
-**دائیں سے بائیں لکھی جانے والی زبانیں، اب Claude میں ٹھیک ٹھیک نظر آتی ہیں۔**
-خودکار RTL اور خوبصورت Vazirmatn فونٹ — کسی سیٹنگ کی جھنجھٹ کے بغیر۔
+**براؤزر، VS Code میں Claude Code کی چیٹ، اور macOS پر Claude Desktop میں کلاڈ کے جواب دائیں سے بائیں پڑھیں۔**
+یہ ایکسٹینشن ہر پیراگراف کی سمت الگ پہچانتی ہے۔ اردو جملے میں کسی فنکشن کا انگریزی نام بھی ہو تو جملہ دائیں سے بائیں اور کوڈ کی سطر بائیں سے دائیں پڑھی جاتی ہے۔
+
+[فرق دیکھیں اور اپنے براؤزر یا ایپ کے لیے ایکسٹینشن انسٹال کریں](https://rtl.mahdi.page/ur/)
 
 ![License](https://img.shields.io/badge/License-MIT-3b82f6)
 ![npm](https://img.shields.io/npm/v/rtl-for-claude)
@@ -87,8 +89,7 @@ npx rtl-for-claude
 
 **Browser — Firefox**
 
-1. پہلے `about:debugging` کھول کر **Load Temporary Add-on** پر کلک کریں۔
-2. پھر `browser-extension/manifest.json` فائل چن لیں۔
+[Firefox Add-ons سے RTL for Claude انسٹال کریں](https://addons.mozilla.org/firefox/addon/rtl-for-claude/)۔
 
 **VS Code — Claude Code**
 
